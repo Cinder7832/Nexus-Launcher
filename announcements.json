@@ -1,5 +1,14 @@
 {
   "announcements": [
+     {
+      "id": "pl3a5e-sav3-m3",
+      "title": "PL3A5E SAV3 M3",
+      "date": "2026-11-30",
+      "tag": "New Game",
+      "body": [
+        "STAY AWAY!"
+      ]
+    },
     {
       "id": "magic-and-monsters",
       "title": "Magic and Monsters",
