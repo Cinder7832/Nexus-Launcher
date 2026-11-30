@@ -1,5 +1,22 @@
 {
   "games": [
+    {
+      "id": "pl3a5e-sav3-m3",
+      "name": "PL3A5E SAV3 M3",
+      "description": "01010100 01101000 01101001 01110011 00100000 01101001 01110011 00100000 01101101 01111001 00100000 01101111 01101110 01101100 01111001 00100000 01101000 01101111 01110000 01100101 00101100 00100000 01101001 00100000 01100001 01101101 00100000 01100010 01100101 01100111 01100111 01101001 01101110 01100111 00100000 01111001 01101111 01110101",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/pl3a5e-sav3-m3-v1.0.0/Pl3A5E.SAV3.M3.zip",
+      "categories": [ "2D", "Horror" ],
+      "developers": [ "L̸̨̛̦͍͍͉̭̰͔͚͓̝̄̒́͊̆̈́̓̾̓͗̌̈́͑u̴̧̝̳͓̝͛̓͐̈́̉̀́̃̎̓̃̕͝͝͝ċ̶̢̩͈̰͉̮̮̝̦̗͒̄̕y̴̮̦͚̮͓̠̆͊͒̈́̃̀͐̄̾̌͒̍̔̕ ̸̦̀̈́͋̽͒̒̚͠͝G̸̡̫͠ṙ̷̢̛͚̮̰͓̹̭͉̜͇̰͎̪̋́͒̈́͗a̷̦͎͔͓̝͈͚͚̰̣̲̲̱͐̒͊ͅv̶̝̝̖͖̻͍͙̞̣̫͎̺̒́̃͒͂͋͊̽̕͝ͅe̸͙̣̪͑̏̑̕ͅs̶̲̹̗͕̥̥̳͔̪̘͊̌͂͑̈́̏̕" ],
+      "engine": "Python",
+      "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/hero.png",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/changelogs/pl3a5e-sav3-m3.json",
+      "inputSupport": [ "keyboardMouse" ],
+      "playerModes": [ "singleplayer" ]
+    },
      {
       "id": "uki-uki-literature-club",
       "name": "WAKE UP.... GET UP... GET GOING",
@@ -8,7 +25,7 @@
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/uki-uki-literature-club-v1.0.0/Uki.Uki.Literature.Club.zip",
       "categories": [ "2D", "Horror" ],
       "developers": [ "L̸̨̛̦͍͍͉̭̰͔͚͓̝̄̒́͊̆̈́̓̾̓͗̌̈́͑u̴̧̝̳͓̝͛̓͐̈́̉̀́̃̎̓̃̕͝͝͝ċ̶̢̩͈̰͉̮̮̝̦̗͒̄̕y̴̮̦͚̮͓̠̆͊͒̈́̃̀͐̄̾̌͒̍̔̕ ̸̦̀̈́͋̽͒̒̚͠͝G̸̡̫͠ṙ̷̢̛͚̮̰͓̹̭͉̜͇̰͎̪̋́͒̈́͗a̷̦͎͔͓̝͈͚͚̰̣̲̲̱͐̒͊ͅv̶̝̝̖͖̻͍͙̞̣̫͎̺̒́̃͒͂͋͊̽̕͝ͅe̸͙̣̪͑̏̑̕ͅs̶̲̹̗͕̥̥̳͔̪̘͊̌͂͑̈́̏̕" ],
-      "engine": "Unity Engine",
+      "engine": "Python",
       "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/uki-uki-literature-club/cover.jpg",
       "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/uki-uki-literature-club/hero.jpg",
       "videos": [],
