@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "pl3a5e-sav3-m3",
+      "name": "PL3A5E SAV3 M3",
+      "description": "01010100 01101000 01101001 01110011 00100000 01101001 01110011 00100000 01101101 01111001 00100000 01101111 01101110 01101100 01111001 00100000 01101000 01101111 01110000 01100101 00101100 00100000 01101001 00100000 01100001 01101101 00100000 01100010 01100101 01100111 01100111 01101001 01101110 01100111 00100000 01111001 01101111 01110101",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/pl3a5e-sav3-m3-v1.0.0/Pl3A5E.SAV3.M3.zip",
+      "categories": [
+        "2D",
+        "Horror"
+      ],
+      "developers": [
+        "L̸̨̛̦͍͍͉̭̰͔͚͓̝̄̒́͊̆̈́̓̾̓͗̌̈́͑u̴̧̝̳͓̝͛̓͐̈́̉̀́̃̎̓̃̕͝͝͝ċ̶̢̩͈̰͉̮̮̝̦̗͒̄̕y̴̮̦͚̮͓̠̆͊͒̈́̃̀͐̄̾̌͒̍̔̕ ̸̦̀̈́͋̽͒̒̚͠͝G̸̡̫͠ṙ̷̢̛͚̮̰͓̹̭͉̜͇̰͎̪̋́͒̈́͗a̷̦͎͔͓̝͈͚͚̰̣̲̲̱͐̒͊ͅv̶̝̝̖͖̻͍͙̞̣̫͎̺̒́̃͒͂͋͊̽̕͝ͅe̸͙̣̪͑̏̑̕ͅs̶̲̹̗͕̥̥̳͔̪̘͊̌͂͑̈́̏̕"
+      ],
+      "engine": "Python",
+      "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/hero.png",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/changelogs/pl3a5e-sav3-m3.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "uki-uki-literature-club",
+      "name": "WAKE UP.... GET UP... GET GOING",
+      "description": "Ǵ̷̨͓̯̹̙̪̯͂̔̈́̈͐̕̕͜͝Ę̵̮̼̙̫̜̩̤̬̮͍̣͚̭̯͍͉̗̳̤̲͑̉̈́̌̚ͅT̶̨̡̡̡̢̛͈̙̱̼͖̦̣̪̼̹͓̣̖̺͖̀̾̆̀̓̈͌̐̈́̀̀̍́͘ͅ ̶̨̤͕̥̤͙͔̪̅̔̇͆͌̆̎̆́́̂̊̄̉͋̃̈́̀̅̃͊̐̈́̎̃̕͝Ơ̷̧̡̠̜̮̲̪͛̿̈͆̾̈̒̍̊͑Ư̶̟͒́̃͛̆̂͆̇͛̽̈́͒̈́̌̈́̐̌͐̉̋̈́̏́̇̚͠͝͝͠T̴̞̯̣͎̞͑͊̈͌̇́̎̓̈́͒̈́̚̚͜͝ ̸̡̧̛̙̙̈́̓̈̑̓́̈́̈́̐̈́̋̽͗̑̈͘̚̕͝ͅW̸̦̮̅̇̓̑̾̿͠Ḩ̷̥̦̭̫͖͓̲̞̯͖̖̞̝̇́̆̈́̿̈́̉͌̾̃̍̍̎̿̑̽͒͗̃̀͑̈́͘͠͠Ȋ̴̧̳̮͚̩͕̣͇̱̯̟̩̲̀̂͑͂̒̃̈́̐͐̌̀̇̉͂͐̄̈͊͘̕̚͜͠͠L̷̻̱̱̱̹̳̪̮̙̞͕̹̝̠̮̦̳̪̜̹̀̊̋̾̿̀̃̾͛̈́̽̄̐̉̄̈̍̄͌́̒̕͠ͅE̴̡̨͙̮͓͚̞̩̱̝͓̣̎̿̄̈́̎̃̄́͑̈́̈́̀͂́̏͐͂̅̌̚͝͠ͅ ̸̛̘̮̣̼̜̹͕̣̗͕̭̊̈͂́̓͑̈́͒͐̔͋̐́̍͂̌͛̇̓͌̔̈̔̕͜͝͠Y̷̧̢̫̜̤͎̞͖̳̙̥̯͈̰̠̳̦̿̂͋͜͜ͅO̸̱̬͈̬̰̞̭͈̗̯̠͍̝̗̟̹͕̝̯̼͙̾̆̀̃̽͛́͆̇̈́̊̃͘ͅƯ̷̰̠͈͎̳̩͎̼̲̯̐̄̈͂ ̶̨̛̠̭̥̫͙͕̙̥͙͈̠̣̞͖͎̙̟̖͍̯͚̜͚̙̦̟̺̊͊̓̾̅͒̉̇̓͆̽̉͋̈̀̌̿͊͝͝͝ͅS̴̡̢̡̨̡̘͎̱̪̩̯̬̞̖̤̤͓͎̝͉̜̼̦̃͌̈́̿̏̔̂͝Ţ̴̨̢̭̦̯̺̜̲̬͍̘̭̜͙̹̜̲̄̂́̂̏͗̃̈́͆͛̈́̿̽̔̄̀̀̂̈́̿͘̕̕͜͜ͅĮ̶̣͉̳̮̦̳̬̱̮̮̪̪̣̅̆͘L̵̨̛̩̺͋́̐̓̒̀́̆̎́̽̈́̄̇̏́̊̇̌̃̏́̚L̸̢̢͍̪͚͓̪͒̈̋̊̿̈́̄̅̈́̓̓̽̽͘͜ ̸̢̡̧̭̘͕̩͔͇̜̟̲̝̪͇̗̻̭̥̭̣̪͓̈́̒̈́͗͋͜ͅC̵̡̛͙̫̖͇̼̳͚͇͇̜̫͓̊̿̊̂̄̽A̴̡̧̻͈̭͇͖̞͍̞̠̮̟͈͉͔͉͈͇̹̲̬̘̥͗̊͛̓̂̊̒̐̆̈́̑͆͗͆̍́̚͘͝ͅͅN̴̨̠̦̩̗͓̤̥͓͍̤̯̬͇̥̙̝̟͉̝̰̫̊̌́͌̌̀͒̏̏͆̑͌̏̈́͐͊̀̌͋͒̿̓̃͠͠",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/uki-uki-literature-club-v1.0.0/Uki.Uki.Literature.Club.zip",
+      "categories": [
+        "2D",
+        "Horror"
+      ],
+      "developers": [
+        "L̸̨̛̦͍͍͉̭̰͔͚͓̝̄̒́͊̆̈́̓̾̓͗̌̈́͑u̴̧̝̳͓̝͛̓͐̈́̉̀́̃̎̓̃̕͝͝͝ċ̶̢̩͈̰͉̮̮̝̦̗͒̄̕y̴̮̦͚̮͓̠̆͊͒̈́̃̀͐̄̾̌͒̍̔̕ ̸̦̀̈́͋̽͒̒̚͠͝G̸̡̫͠ṙ̷̢̛͚̮̰͓̹̭͉̜͇̰͎̪̋́͒̈́͗a̷̦͎͔͓̝͈͚͚̰̣̲̲̱͐̒͊ͅv̶̝̝̖͖̻͍͙̞̣̫͎̺̒́̃͒͂͋͊̽̕͝ͅe̸͙̣̪͑̏̑̕ͅs̶̲̹̗͕̥̥̳͔̪̘͊̌͂͑̈́̏̕"
+      ],
+      "engine": "Python",
+      "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/uki-uki-literature-club/cover.jpg",
+      "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/uki-uki-literature-club/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/changelogs/uki-uki-literature-club.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "magic-and-monsters",
+      "name": "Magic and Monsters",
+      "description": "",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/magic-and-monsters-v1.0.0/Magic.and.Monsters.zip",
+      "categories": [
+        "2D",
+        "Puzzle"
+      ],
+      "developers": [
+        "Katherine Allen"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/magic-and-monsters.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "seal-break",
+      "name": "Seal Break",
+      "description": "Full game coming soon (Possibly...maybe...probaby not)",
+      "version": "0.0.1",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/seal-break-v0.0.1/Seal.Break.zip",
+      "categories": [
+        "2D"
+      ],
+      "developers": [
+        "Johan Cardozo"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/seal-break.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "no-path",
+      "name": "No Path",
+      "description": "Your very own adventure, explore dungeons and castles in this text adventure game. However not everything is as it seems...",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/no-path-v1.0.0/No.Path.zip",
+      "categories": [
+        "2D",
+        "Adventure"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/no-path.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "temporal-shift",
+      "name": "Temporal Shift",
+      "description": "A time shifting puzzle game where you must switch between different time zones to solve puzzles and progress through levels.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/temporal-shift-v1.0.0/Temporal.Shift.zip",
+      "categories": [
+        "3D",
+        "Puzzle"
+      ],
+      "developers": [
+        "Abhinav Saha"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-3.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-4.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-5.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-6.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-7.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/shot-8.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/temporal-shift.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "gem-alert",
+      "name": "Gem Alert",
+      "description": "Gem Alert is a 2D platformer inspiredd by Pizza Tower, where you have to excape from the fat ugly police oficer with the money and steal the gem fr. A and D to move left and right, W to jump, and Shift to Sprint.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/gem-alert-v1.0.0/Gem.Alert.zip",
+      "categories": [
+        "2D",
+        "Platformer"
+      ],
+      "developers": [
+        "Alfie Ladd",
+        "Bailey",
+        "Gigglesaurus",
+        "Lauren"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/shot-2.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/gem-alert.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "ravensdown",
+      "name": "Ravensdown",
+      "description": "A 3D village diorama",
+      "version": "1.0.0",
+      "zipUrl": "https://pub-7c3bc4f7291741d899eff074054dd8fc.r2.dev/games/ravensdown/1.0.0/Ravensdown.zip",
+      "categories": [
+        "3D",
+        "Diorama"
+      ],
+      "developers": [
+        "Devanand Asai"
+      ],
+      "engine": "Unreal Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/ravensdown/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/ravensdown/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/ravensdown/shot-1.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/ravensdown.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "rebound",
+      "name": "Rebound",
+      "description": "A 3D movement shooter (Beta)",
+      "version": "0.0.1",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/rebound-v0.0.1/Rebound.zip",
+      "categories": [
+        "3D",
+        "Movement Shooter"
+      ],
+      "developers": [
+        "Devanand Asai",
+        "Hiro Starritt",
+        "Riley Gough",
+        "Johan Cardozo"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rebound/cover.jpg",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/rebound.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "momentum-unbound",
+      "name": "Momentum Unbound",
+      "description": "You need to escape, again.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-unbound-v1.0.0/Momentum.Unbound.zip",
+      "categories": [
+        "2D",
+        "Bullet Hell"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-unbound/cover.jpg",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/momentum-unbound.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "l3gd-clicker",
+      "name": "L3GD Clicker",
+      "description": "If you've ever wanted to be in a videogame, now you can be! In L3GD Clicker, everyone in L3GD can be in the game.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/l3gd-clicker-v1.0.0/L3GD.Clicker.zip",
+      "categories": [
+        "2D",
+        "Clicker"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/l3gd-clicker/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/l3gd-clicker/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/l3gd-clicker.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "the-night-shift-out-of-this-world",
+      "name": "The Nightshift Out of This World",
+      "description": "A detective horror game!",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-nightshift-out-of-this-world-v1.0.0/The.Nightshift.Out.of.This.World.zip",
+      "categories": [
+        "3D",
+        "Horror"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/blob/main/changelogs/the-night-shift-out-of-this-world",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "the-hollowing",
+      "name": "The Hollowing",
+      "description": "A 3D horror game about a person uncovering their past.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-hollowing-v1.0.0/The.Hollowing.zip",
+      "categories": [
+        "3D",
+        "Horror"
+      ],
+      "developers": [
+        "Riley Gough"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/shot-3.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/shot-4.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/the-hollowing.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "spiral",
+      "name": "SPIRAL",
+      "description": "",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/spiral-v1.0.0/SPIRAL.zip",
+      "categories": [
+        "2D"
+      ],
+      "developers": [
+        "Lauren"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spiral/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spiral/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/spiral.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "blue-lock-clicker",
+      "name": "Blue Lock Clicker",
+      "description": "A fan game game of the Blue Lock series where you touch the plushie counterparts of them.",
+      "version": "0.4.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-cliker-v0.4.0/Blue.Lock.Clicker.zip",
+      "categories": [
+        "2D"
+      ],
+      "developers": [
+        "Riley Gough"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/blue-lock-clicker/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/blue-lock-clicker/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/blue-lock-clicker/shot-1.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/blue-lock-clicker.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "eroded-sands",
+      "name": "Eroded Sands",
+      "description": "A small scale 3D desert diorama",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/eroded-sands-v1.0.1/Eroded.Sands.zip",
+      "categories": [
+        "3D",
+        "Diorama"
+      ],
+      "developers": [
+        "Devanand Asai"
+      ],
+      "engine": "Unreal Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/eroded-sands/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/eroded-sands/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/eroded-sands/shot-1.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/eroded-sands.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "momentum-bound",
+      "name": "Momentum Bound",
+      "description": "Have you ever been trapped in your own head? Tortured by the misdeeds of your past? Find out if you can escape in Momentum Bound",
+      "version": "3.5.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-v3.5.0/Momentum.Bound.zip",
+      "categories": [
+        "2D",
+        "Roguelike"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/shot-1.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/momentum-bound.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "touhou-but-peak",
+      "name": "Touhou But Peak",
+      "description": "Peak",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/touhou-but-peak-v1.0.0/Touhou.But.Peak.zip",
+      "categories": [
+        "2D",
+        "Bullet Hell"
+      ],
+      "developers": [
+        "Hiro Starritt"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/touhou-but-peak/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/touhou-but-peak/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/touhou-but-peak.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "mag-curse",
+      "name": "Mag-Curse",
+      "description": "Magnesium",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/mag-curse-v1.0.0/Mag-Curse.zip",
+      "categories": [
+        "2D",
+        "Platformer"
+      ],
+      "developers": [
+        "Maksymilian Gorminski"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/mag-curse/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/mag-curse/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/mag-curse.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "stride-zero",
+      "name": "Stride Zero",
+      "description": "Full game coming soon",
+      "version": "0.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/stride-zero-v1.0.0/Stride.Zero.zip",
+      "categories": [
+        "2D"
+      ],
+      "developers": [
+        "Johan Cardozo"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/stride-zero/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/stride-zero/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/stride-zero.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "a-knights-leap-of-faith",
+      "name": "A Knights Leap of Faith",
+      "description": "Pain",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/a-knights-leap-of-faith-v1.0.0/A.Knights.Leap.of.Faith.zip",
+      "categories": [
+        "2D",
+        "Platformer"
+      ],
+      "developers": [
+        "Ben Freeman"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/a-knights-leap-of-faith/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/a-knights-leap-of-faith/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/a-knights-leap-of-faith.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "momentum-bound-demo",
+      "name": "Momentum Bound Demo",
+      "description": "Have you ever been trapped in your own head? Tortured by the misdeeds of your past? Find out if you can escape in Momentum Bound",
+      "version": "0.2.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-demo-v0.2.0/Momentum.Bound.Demo.zip",
+      "categories": [
+        "2D",
+        "Roguelike"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound-demo/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound-demo/hero.png",
+      "videos": [
+        "https://github.com/Cinder7832/Nexus-Launcher/blob/main/videos/momentum-bound/Momentum%20Bound%20Teaser%20Trailer.mp4",
+        "https://github.com/Cinder7832/Nexus-Launcher/blob/main/videos/momentum-bound/Momentum%20Bound%20Trailer.mp4"
+      ],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/momentum-bound-demo.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "rhat",
+      "name": "Rhat",
+      "description": "hey hey hey this is my game rhat please leave any comments of anything i could add, i will be trying to add as much as i can. for now this is just an early version",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/rhat-v1.0.0/Rhat.zip",
+      "categories": [
+        "2D",
+        "Platformer"
+      ],
+      "developers": [
+        "Gigglesaurus"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rhat/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rhat/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/rhat.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "slime-impact-2d",
+      "name": "Slime Impact 2D",
+      "description": "The 2D sequel to Slime Impact covering the journey of Hu Tao who’s quest is to bring Slime King’s evil reign to an end and save Lady Furina, the Archon of Fontaine.",
+      "version": "3.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-2d-v3.0.0/Slime.Impact.2D.zip",
+      "categories": [
+        "2D",
+        "Metroidvania"
+      ],
+      "developers": [
+        "Riley Gough"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact-2d/cover.jpg",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/slime-impact-2d.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "earthling",
+      "name": "Earthling",
+      "description": "",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/earthling-v1.0.0/Earthling.zip",
+      "categories": [
+        "2D"
+      ],
+      "developers": [
+        "Lauren"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/earthling/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/earthling/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/earthling.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "high-time",
+      "name": "High Time",
+      "description": "Craig is evil and he does bad things.",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/high-time-v1.0.0/High.Time.zip",
+      "categories": [
+        "3D",
+        "Platformer"
+      ],
+      "developers": [
+        "Hiro Starritt"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/shot-3.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/shot-4.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/high-time.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "spillways",
+      "name": "Spillways",
+      "description": "Because of the tale of the rat man, your friends decided to dare you to explore a sewer. Armed with nothing but a lighter, you must uncover the secrets that lie within. Soon you'll realise all is not as it seems...",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/spillways-v1.0.0/Spillways.zip",
+      "categories": [
+        "3D",
+        "Tunnel",
+        "Horror"
+      ],
+      "developers": [
+        "The Lonely Devs",
+        "Isaac Nash",
+        "Katherine Allen"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/shot-2.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/spillways.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "momentum",
+      "name": "Momentum",
+      "description": "You must escape! You are a lost soul, determined to claw your way out of hell, to find a better place, can you make the climb?",
+      "version": "3.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-v3.1.0/Momentum.zip",
+      "categories": [
+        "3D",
+        "Platformer"
+      ],
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum/hero.jpg",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/momentum.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "cubo",
+      "name": "Cubo",
+      "description": "A pixel art metroidvania",
+      "version": "0.4.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.4.0/Cubo.zip",
+      "categories": [
+        "2D",
+        "Metroidvania"
+      ],
+      "developers": [
+        "Devanand Asai"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/shot-2.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/cubo.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "constructed",
+      "name": "Constructed",
+      "description": "A platformer based in a construction site",
+      "version": "0.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/constructed-v1.0.0/Constructed.zip",
+      "categories": [
+        "3D",
+        "Platformer"
+      ],
+      "developers": [
+        "Devanand Asai"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/shot-3.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/constructed.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "small-problems",
+      "name": "Small Problems",
+      "description": "There are some small problems!",
+      "version": "1.0.1",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/small-problems-v1.0.1/Small.Problems.zip",
+      "categories": [
+        "3D",
+        "Game Jam",
+        "Retro"
+      ],
+      "developers": [
+        "Fliffan",
+        "Subagent"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/small-problems/cover.jpg",
+      "heroUrl": "",
+      "videos": [],
+      "images": [],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/small-problems.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "slime-impact",
+      "name": "Slime Impact",
+      "description": "Hutao Platformer",
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-v1.0.0/Slime.Impact.zip",
+      "categories": [
+        "3D",
+        "Platformer"
+      ],
+      "developers": [
+        "Riley Gough"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/shot-3.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/slime-impact.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "the-forgotten-line",
+      "name": "The Forgotten Line",
+      "description": "Something lurks in the shadows!",
+      "version": "0.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-forgotten-line-v0.1.0/The.Forgotten.Line.zip",
+      "categories": [
+        "3D",
+        "Tunnel",
+        "Horror"
+      ],
+      "developers": [
+        "Devanand Asai",
+        "Riley Gough",
+        "Hiro Starritt"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/shot-3.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/the-forgotten-line.json",
+      "inputSupport": [
+        "keyboardMouse",
+        "controller"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    },
+    {
+      "id": "everdew",
+      "name": "Everdew",
+      "description": "Earn 1,000,000 in 30 days to save your late grandfather’s farm from your ambitious brother",
+      "version": "0.4.2",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.4.2/Everdew.zip",
+      "categories": [
+        "2D",
+        "Game Jam"
+      ],
+      "developers": [
+        "Devanand Asai",
+        "Riley Gough",
+        "Hiro Starritt",
+        "Johan Cardozo"
+      ],
+      "engine": "Unity Engine",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/hero.jpg",
+      "videos": [],
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/shot-1.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/shot-2.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/shot-3.jpg"
+      ],
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/everdew.json",
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ]
+    }
+  ]
+}
