@@ -2,11 +2,15 @@
   "id": "aseprite",
   "entries": [
     {
-      "version": "1.3.4",
-      "date": "2026-04-13",
-      "title": "Aseprite",
+      "version": "1.3.18.6",
+      "date": "2026-12-12",
+      "title": "Aseprite v1.3.18.6",
       "body": [
-        "- Aseprite"
+        "- Fixed crash introduced in v1.3.18.4 pasting tilemaps + better support to copy & paste tilemaps between different layers/sprites",
+        "- Sprite Sheet JSON: Escape line breaks correctly for exported user data",
+        "- Fixed base64 encoding for certain brushes in user.aseprite-brushes file",
+        "- Linux: X11 improvements for resizing and Ctrl+keyboard shortcuts",
+        "- Lua API: Fixed dialog relayout not invalidating display and contents"
       ]
     }
   ]
