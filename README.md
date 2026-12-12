@@ -68,18 +68,18 @@ The launcher reads its Store from these files on `main`:
 | File | Contents |
 | --- | --- |
 | `games-catalogue.json` | `{ "schemaVersion": 1, "games": [ ... ] }`: every game in the Store |
-| `software-catalogue.json` | `{ "schemaVersion": 1, "software": [ ... ] }`: apps shown under **All Software** |
+| `apps-catalogue.json` | `{ "schemaVersion": 1, "apps": [ ... ] }`: every app in the Store, shown under **All Apps** |
 | `collections.json` | Curated collections of game ids (games only) |
 | `store.json` | **Frozen.** Read only by launchers older than 6.0.0. Do not add new entries here |
 
-Games and software share one entry shape: `id`, `name`, `description`, `version`, `zipUrl`, `categories`, `developers`, `imageUrl`, `heroUrl`, `images`, `videos` and `changelogUrl`. Games also use `engine`, `inputSupport` and `playerModes`.
+Games and apps share one entry shape: `id`, `name`, `description`, `version`, `zipUrl`, `categories`, `developers`, `imageUrl`, `heroUrl`, `images`, `videos` and `changelogUrl`. Games also use `engine`, `inputSupport` and `playerModes`.
 
 Optional fields for either kind:
 
 - `launchExe`: the exe to open, relative to the extracted folder (for example `bin/App.exe`). Defaults to `<name>.exe`.
 - `sha256`: the SHA-256 of the zip. The launcher refuses an install whose download doesn't match.
 - `sizeBytes`: the download size in bytes.
-- `license` and `homepageUrl`: shown on software pages.
+- `license` and `homepageUrl`: shown on app pages.
 
 A changelog file (`changelogs/<id>.json`) is `{ "id": "<id>", "entries": [ { "version", "date", "title", "body": [ ... ] } ] }`. The launcher reads only `entries`; the id field is a label for people.
 
