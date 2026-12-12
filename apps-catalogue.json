@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "software": [
+  "apps": [
     {
       "id": "aseprite",
       "name": "Aseprite",
@@ -13,11 +13,11 @@
       "developers": ["Igara Studio S.A."],
       "license": "Proprietary (EULA)",
       "homepageUrl": "https://aseprite.org/",
-      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/software/aseprite/cover.jpg",
-      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/software/aseprite/hero.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/apps/aseprite/cover.jpg",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/apps/aseprite/hero.jpg",
       "images": [],
       "videos": [],
-      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/software/aseprite.json"
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/apps/aseprite.json"
     }
   ]
 }
