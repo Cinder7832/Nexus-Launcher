@@ -3,23 +3,23 @@
     {
       "title": "Craig Series",
       "description": "The saga of Craig the tophat",
-      "gameIds": ["momentum-unbound","momentum-bound","momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew"]
+      "id": ["momentum-unbound","momentum-bound","momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew"]
     },
     {
       "title": "Momentum Series",
-      "gameIds": ["momentum-unbound", "momentum-bound","momentum-bound-demo", "momentum"]
+      "id": ["momentum-unbound", "momentum-bound","momentum-bound-demo", "momentum"]
     },
     {
       "title": "Slime Impact Series",
-      "gameIds": ["slime-impact", "slime-impact-2d"]
+      "id": ["slime-impact", "slime-impact-2d"]
     },
     {
       "title": "Team Chiburren",
-      "gameIds": ["everdew", "rebound"]
+      "id": ["everdew", "rebound"]
     },
     {
       "title": "Lonley Devs",
-      "gameIds": ["spillways"]
+      "id": ["spillways"]
     }
   ]
 }
