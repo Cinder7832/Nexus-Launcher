@@ -81,7 +81,7 @@ Optional fields for either kind:
 - `sizeBytes`: the download size in bytes.
 - `license` and `homepageUrl`: shown on software pages.
 
-A changelog file (`changelogs/<id>.json`) is `{ "id": "<id>", "entries": [ { "version", "date", "title", "body": [ ... ] } ] }`. The launcher reads only `entries`; the id field is a label for people (older game changelogs call it `gameId`).
+A changelog file (`changelogs/<id>.json`) is `{ "id": "<id>", "entries": [ { "version", "date", "title", "body": [ ... ] } ] }`. The launcher reads only `entries`; the id field is a label for people.
 
 Every download is a `.zip` uploaded to a GitHub Release (`<id>-v<version>`), and `zipUrl` must be `https://`. Ids must be unique across both catalogues.
 
