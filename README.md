@@ -76,10 +76,30 @@ Games and apps share one entry shape: `id`, `name`, `description`, `version`, `z
 
 Optional fields for either kind:
 
-- `launchExe`: the exe to open, relative to the extracted folder (for example `bin/App.exe`). Defaults to `<name>.exe`.
+- `launchExe`: the exe to open, relative to the extracted folder (for example `bin/App.exe`). Defaults to `<name>.exe`. Breeze also uses it to find installs made before it started marking install folders.
+- `exeSha256`: the SHA-256 of that exe as it is in the zip. Breeze uses it to find the exe again after a player renames it or its folder.
 - `sha256`: the SHA-256 of the zip. The launcher refuses an install whose download doesn't match.
 - `sizeBytes`: the download size in bytes.
 - `license` and `homepageUrl`: shown on app pages.
+
+Older launchers ignore fields they don't know, so these can be added at any time.
+
+### Filling the metadata
+
+`scripts/fill-catalogue-metadata.js` downloads every zip and fills `sha256`, `sizeBytes`, `launchExe` and `exeSha256` for you. It needs only Node (18 or later), with no `npm install`:
+
+```powershell
+node scripts/fill-catalogue-metadata.js --dry-run              # show what would change, write nothing
+node scripts/fill-catalogue-metadata.js                        # update both catalogue files
+node scripts/fill-catalogue-metadata.js --only seal-break      # one entry (repeat --only for more)
+```
+
+Run it after uploading a new zip or changing a `zipUrl`, then review `git diff` before committing. It:
+
+- keeps the files' formatting and field order, adds new fields right after `zipUrl`, and never removes a field;
+- sets `launchExe` only when the zip has exactly one exe at its top level (ignoring helpers such as `UnityCrashHandler64.exe`). When there are several it lists them as a warning instead of guessing: set `launchExe` by hand and run it again to fill `exeSha256`;
+- keeps an existing `launchExe` and warns if that exe isn't in the zip;
+- warns when `version` doesn't match the `<id>-v<version>` release tag in `zipUrl`, and when a zip isn't on a GitHub Release (no tag to check).
 
 A changelog file (`changelogs/<id>.json`) is `{ "id": "<id>", "entries": [ { "version", "date", "title", "body": [ ... ] } ] }`. The launcher reads only `entries`; the id field is a label for people.
 

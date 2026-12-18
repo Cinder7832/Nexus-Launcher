@@ -7,6 +7,10 @@
       "description": "01010100 01101000 01101001 01110011 00100000 01101001 01110011 00100000 01101101 01111001 00100000 01101111 01101110 01101100 01111001 00100000 01101000 01101111 01110000 01100101 00101100 00100000 01101001 00100000 01100001 01101101 00100000 01100010 01100101 01100111 01100111 01101001 01101110 01100111 00100000 01111001 01101111 01110101",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/pl3a5e-sav3-m3-v1.0.0/Pl3A5E.SAV3.M3.zip",
+      "sha256": "e453dd045f42ed2432d045b3c1d5f59acb930784265271e685d61d5bd8aca004",
+      "sizeBytes": 32528382,
+      "launchExe": "Pl3A5E SAV3 M3.exe",
+      "exeSha256": "5dad21ba11c05e4eef25f7c6d9f778d463a8a0a034964c37a66aecb6d51aa311",
       "categories": [
         "2D",
         "Horror"
@@ -33,6 +37,10 @@
       "description": "",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/magic-and-monsters-v1.0.0/Magic.and.Monsters.zip",
+      "sha256": "b2f13c3e7da3906ad973abe13a43073fff73682e69ded0e231d537f816ba336c",
+      "sizeBytes": 36832346,
+      "launchExe": "Magic and Monsters.exe",
+      "exeSha256": "b63f748893010626778b24003ccbfb244b11bf7ec44dac624d8b409a1c5e6154",
       "categories": [
         "2D",
         "Puzzle"
@@ -59,6 +67,10 @@
       "description": "Full game coming soon (Possibly...maybe...probaby not)",
       "version": "0.0.1",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/seal-break-v0.0.1/Seal.Break.zip",
+      "sha256": "2337a7645584c951df36fcba2e46880647f799b617e360a3ea2167a9c35c5968",
+      "sizeBytes": 35919648,
+      "launchExe": "Seal Break.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
       "categories": [
         "2D"
       ],
@@ -84,6 +96,10 @@
       "description": "Your very own adventure, explore dungeons and castles in this text adventure game. However not everything is as it seems...",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/no-path-v1.0.0/No.Path.zip",
+      "sha256": "536553977a248aedcda4ab18f2f5e2bfbc4ea386cfe3c66e6300dde2c95d4ba7",
+      "sizeBytes": 77597572,
+      "launchExe": "No Path.exe",
+      "exeSha256": "7d0693b8c7efafbea6cae510fe344dbce9432062e771b8724c4ff3477c2290da",
       "categories": [
         "2D",
         "Adventure"
@@ -110,6 +126,10 @@
       "description": "A time shifting puzzle game where you must switch between different time zones to solve puzzles and progress through levels.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/temporal-shift-v1.0.0/Temporal.Shift.zip",
+      "sha256": "d330f09b10f28ab3ded43ac1d35093a333b7fe80aeede0aaa28f714290279b4c",
+      "sizeBytes": 49124877,
+      "launchExe": "Temporal Shift.exe",
+      "exeSha256": "b84ba1e06aa3b0dffb9153c0ff6d8a3b643d911a5e669951e6c4b524771200e3",
       "categories": [
         "3D",
         "Puzzle"
@@ -145,6 +165,10 @@
       "description": "Gem Alert is a 2D platformer inspiredd by Pizza Tower, where you have to excape from the fat ugly police oficer with the money and steal the gem fr. A and D to move left and right, W to jump, and Shift to Sprint.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/gem-alert-v1.0.0/Gem.Alert.zip",
+      "sha256": "646d5e16418ff96717e49e864ae4409cb9df3d01b0e7c9ebc6be893924ffde86",
+      "sizeBytes": 47609507,
+      "launchExe": "Gem Alert.exe",
+      "exeSha256": "a30757fdaced5b2b01a43651642425666cf958f9671c42aea4a5837369535d33",
       "categories": [
         "2D",
         "Platformer"
@@ -177,6 +201,10 @@
       "description": "A 3D village diorama",
       "version": "1.0.0",
       "zipUrl": "https://pub-7c3bc4f7291741d899eff074054dd8fc.r2.dev/games/ravensdown/1.0.0/Ravensdown.zip",
+      "sha256": "3817e4a0fcc30a2b98367a6791c293d17dd1744896e2e4c1d3e4f9c6e1f9939c",
+      "sizeBytes": 3225648711,
+      "launchExe": "Ravensdown.exe",
+      "exeSha256": "a8c15e70f3a2d2a39b3221ba0fc9d0a6a20a7fb8d5cff0f4b5eb5b5b717fff21",
       "categories": [
         "3D",
         "Diorama"
@@ -206,6 +234,10 @@
       "description": "A 3D movement shooter (Beta)",
       "version": "0.0.1",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/rebound-v0.0.1/Rebound.zip",
+      "sha256": "5e6fdcd82d437c33c0d4ebaf8ea56b1688a281e5cd708d337f2daef1113f9ff7",
+      "sizeBytes": 334239694,
+      "launchExe": "Rebound.exe",
+      "exeSha256": "56d67649c50800c6fe476df77ebb3fe3dd5aa47d4ed2c9f8a6793dd21c0efb28",
       "categories": [
         "3D",
         "Movement Shooter"
@@ -235,6 +267,10 @@
       "description": "You need to escape, again.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-unbound-v1.0.0/Momentum.Unbound.zip",
+      "sha256": "0ee72cf9fbf0760fff6f704bd579fd4b406590ba72481106f368d8e2b34c2e02",
+      "sizeBytes": 78037758,
+      "launchExe": "Momentum Unbound.exe",
+      "exeSha256": "228c3c63314be2295f4b079af707dc6162fda1a98517ac62f2d50827ff747776",
       "categories": [
         "2D",
         "Bullet Hell"
@@ -261,6 +297,10 @@
       "description": "If you've ever wanted to be in a videogame, now you can be! In L3GD Clicker, everyone in L3GD can be in the game.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/l3gd-clicker-v1.0.0/L3GD.Clicker.zip",
+      "sha256": "3a62ca5e0e17734d58251c0f5119948b915cad8cbc230189ea421f245f5f6f82",
+      "sizeBytes": 312047382,
+      "launchExe": "L3GD Clicker.exe",
+      "exeSha256": "7f2e97f67c17e8a2805b3d993e1d1c779cfdfb481a935b3433c8b5569fa4125d",
       "categories": [
         "2D",
         "Clicker"
@@ -287,6 +327,10 @@
       "description": "A detective horror game!",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-nightshift-out-of-this-world-v1.0.0/The.Nightshift.Out.of.This.World.zip",
+      "sha256": "661a52fc8451ede0806dc60e0357d11019d0bff75be17bc713f5b9e64b30db7c",
+      "sizeBytes": 854416997,
+      "launchExe": "The Nightshift Out of This World.exe",
+      "exeSha256": "b86ddbbd8bd3cc955895fd9fd0af45e6d67332c9949478ba65e8778b41c314a1",
       "categories": [
         "3D",
         "Horror"
@@ -313,6 +357,10 @@
       "description": "A 3D horror game about a person uncovering their past.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-hollowing-v1.0.0/The.Hollowing.zip",
+      "sha256": "21fe793d6d117e6fd511d1735dfaa74ecbc88138b79cce69054269aa9e1d7d98",
+      "sizeBytes": 336309833,
+      "launchExe": "The Hollowing.exe",
+      "exeSha256": "a0d8bd2e3bd1af444dbe9c6da2b7b02dc572cab70748a525d623def0f21e956a",
       "categories": [
         "3D",
         "Horror"
@@ -343,6 +391,10 @@
       "description": "",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/spiral-v1.0.0/SPIRAL.zip",
+      "sha256": "dcbc1815965c480e910ecf0b706b0ebd08f5933718c8ee20c41de9defc29d6db",
+      "sizeBytes": 165332292,
+      "launchExe": "SPIRAL.exe",
+      "exeSha256": "5be81b3fa7df7c08cadee6f79d6ff3fe95481420f166ba8127390ea669c8b12c",
       "categories": [
         "2D"
       ],
@@ -368,6 +420,10 @@
       "description": "A fan game game of the Blue Lock series where you touch the plushie counterparts of them.",
       "version": "0.4.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-cliker-v0.4.0/Blue.Lock.Clicker.zip",
+      "sha256": "495e5fcb1098bbc418ca07b4b164c1bea3e3f51a09bad1582ceeacebc919d901",
+      "sizeBytes": 75318638,
+      "launchExe": "Blue Lock Clicker.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
       "categories": [
         "2D"
       ],
@@ -395,6 +451,10 @@
       "description": "A small scale 3D desert diorama",
       "version": "1.0.1",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/eroded-sands-v1.0.1/Eroded.Sands.zip",
+      "sha256": "681c48b062fa8b83849832ef50d9e5d4b1492c20ad582de9cd31305afc517ded",
+      "sizeBytes": 603325278,
+      "launchExe": "Eroded Sands.exe",
+      "exeSha256": "5572a34c6b55a64b4cbdf3d3e9b2456c73a84515c878218721434936a9a564dc",
       "categories": [
         "3D",
         "Diorama"
@@ -424,6 +484,10 @@
       "description": "Have you ever been trapped in your own head? Tortured by the misdeeds of your past? Find out if you can escape in Momentum Bound",
       "version": "3.5.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-v3.5.0/Momentum.Bound.zip",
+      "sha256": "7b663264fd2c32d588259b6056bb3efda3fe79f8e6f95b349e4b0161122c3f2f",
+      "sizeBytes": 200684338,
+      "launchExe": "Momentum Bound.exe",
+      "exeSha256": "d8b1f06e8773f2e883b13af8a71f30ef6be57d5fed4f0389a0a942277e9ba7a6",
       "categories": [
         "2D",
         "Roguelike"
@@ -452,6 +516,10 @@
       "description": "Peak",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/touhou-but-peak-v1.0.0/Touhou.But.Peak.zip",
+      "sha256": "759f22d53b63d186372e29e27bc28f84e3118ea87c26cdf04afa6b90d16376fe",
+      "sizeBytes": 64601829,
+      "launchExe": "Touhou But Peak.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
       "categories": [
         "2D",
         "Bullet Hell"
@@ -478,6 +546,10 @@
       "description": "Magnesium",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/mag-curse-v1.0.0/Mag-Curse.zip",
+      "sha256": "f38c0a320628f6a2d268f763d763c05767f51896b892139b3fcd7814749c9b3d",
+      "sizeBytes": 28477681,
+      "launchExe": "Mag-Curse.exe",
+      "exeSha256": "b84ba1e06aa3b0dffb9153c0ff6d8a3b643d911a5e669951e6c4b524771200e3",
       "categories": [
         "2D",
         "Platformer"
@@ -504,6 +576,10 @@
       "description": "Full game coming soon",
       "version": "0.1.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/stride-zero-v1.0.0/Stride.Zero.zip",
+      "sha256": "2fb8fea0461cf12456a96c8e69946b54beb84c376eaeb23102dc5c4fb9b73b34",
+      "sizeBytes": 42240893,
+      "launchExe": "Stride Zero.exe",
+      "exeSha256": "96853aaad19868628c39679c52265298470b007d4cdd4c6e213939dabbec5bc7",
       "categories": [
         "2D"
       ],
@@ -529,6 +605,10 @@
       "description": "Pain",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/a-knights-leap-of-faith-v1.0.0/A.Knights.Leap.of.Faith.zip",
+      "sha256": "e9f630198b203517bf73118d245bdea86451467197022752dc67b6b3aeabfda6",
+      "sizeBytes": 54671308,
+      "launchExe": "A Knights Leap of Faith.exe",
+      "exeSha256": "ced3782761db467b8a0b783a1d19c62c79613ab77ad9aa1b32fa88b6ed6a4af8",
       "categories": [
         "2D",
         "Platformer"
@@ -555,6 +635,10 @@
       "description": "Have you ever been trapped in your own head? Tortured by the misdeeds of your past? Find out if you can escape in Momentum Bound",
       "version": "0.2.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-demo-v0.2.0/Momentum.Bound.Demo.zip",
+      "sha256": "1b7f80bfdffc902301e3ee7f468e25f141065796322590bee534a91468fc9fd0",
+      "sizeBytes": 35538494,
+      "launchExe": "Momentum Bound Demo.exe",
+      "exeSha256": "b276dde183197d8e448c4a9e78689ae72f921888fd61d4e572ffcd550810422f",
       "categories": [
         "2D",
         "Roguelike"
@@ -584,6 +668,10 @@
       "description": "hey hey hey this is my game rhat please leave any comments of anything i could add, i will be trying to add as much as i can. for now this is just an early version",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/rhat-v1.0.0/Rhat.zip",
+      "sha256": "4f953f67b43f5023135358cf9f9836da62ac3ae93a6d1afa0c54dac2d970b75b",
+      "sizeBytes": 129608840,
+      "launchExe": "Rhat.exe",
+      "exeSha256": "cca7d7cb046de1798b2fda4f88a39c64497d1ad47353ba4f65d9b87d5c0efcad",
       "categories": [
         "2D",
         "Platformer"
@@ -610,6 +698,10 @@
       "description": "The 2D sequel to Slime Impact covering the journey of Hu Tao who’s quest is to bring Slime King’s evil reign to an end and save Lady Furina, the Archon of Fontaine.",
       "version": "3.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-2d-v3.0.0/Slime.Impact.2D.zip",
+      "sha256": "4daabf987153b75887b15af26f4665558a37d00267f42950570f4a924da845ea",
+      "sizeBytes": 95421116,
+      "launchExe": "Slime Impact 2D.exe",
+      "exeSha256": "45c95e821bfe5a6ac659c2c94132683d962a8c20effaddbaee00735380d633b3",
       "categories": [
         "2D",
         "Metroidvania"
@@ -636,6 +728,10 @@
       "description": "",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/earthling-v1.0.0/Earthling.zip",
+      "sha256": "32dabffad9fd804a9bee57acd4f0c6ebe9388d4ab0489afb95da360ab510bd1c",
+      "sizeBytes": 76822887,
+      "launchExe": "Earthling.exe",
+      "exeSha256": "cca7d7cb046de1798b2fda4f88a39c64497d1ad47353ba4f65d9b87d5c0efcad",
       "categories": [
         "2D"
       ],
@@ -661,6 +757,10 @@
       "description": "Craig is evil and he does bad things.",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/high-time-v1.0.0/High.Time.zip",
+      "sha256": "128bb832f066ef7ef5f93ecd7e45cb41b9d31ded596ef385768148cca301e6b4",
+      "sizeBytes": 28046373,
+      "launchExe": "High Time.exe",
+      "exeSha256": "b84ba1e06aa3b0dffb9153c0ff6d8a3b643d911a5e669951e6c4b524771200e3",
       "categories": [
         "3D",
         "Platformer"
@@ -692,6 +792,10 @@
       "description": "Because of the tale of the rat man, your friends decided to dare you to explore a sewer. Armed with nothing but a lighter, you must uncover the secrets that lie within. Soon you'll realise all is not as it seems...",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/spillways-v1.0.0/Spillways.zip",
+      "sha256": "c453c15ed350e2f619ee7b5970535d31e73b248c9abf279724abed80543f3109",
+      "sizeBytes": 83333418,
+      "launchExe": "Spillways.exe",
+      "exeSha256": "50fe6d59cefff6150dcd7a4e265906901a3101a79c61f018c9e9e32a5090806e",
       "categories": [
         "3D",
         "Tunnel",
@@ -725,6 +829,10 @@
       "description": "You must escape! You are a lost soul, determined to claw your way out of hell, to find a better place, can you make the climb?",
       "version": "3.1.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-v3.1.0/Momentum.zip",
+      "sha256": "a238ace876b90679b15e4651e7591fc2eac47881de0c0bed6f0e6b523fa26001",
+      "sizeBytes": 273187212,
+      "launchExe": "Momentum.exe",
+      "exeSha256": "c900714b160da1eed44db3acb2333f947599f14dcafdddc1450d88a2afe0d608",
       "categories": [
         "3D",
         "Platformer"
@@ -751,6 +859,10 @@
       "description": "A pixel art metroidvania",
       "version": "0.4.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.4.0/Cubo.zip",
+      "sha256": "e29bd3a9d3a5bae314f29ddb744bace1bac7f59e5cfbf07d59887c0f139edba2",
+      "sizeBytes": 50881258,
+      "launchExe": "Cubo.exe",
+      "exeSha256": "fd93f346c62156b760f9e4bded48ff2e4547f055d88a2df9061e0e4277607262",
       "categories": [
         "2D",
         "Metroidvania"
@@ -781,6 +893,10 @@
       "description": "A platformer based in a construction site",
       "version": "0.1.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/constructed-v1.0.0/Constructed.zip",
+      "sha256": "e65a9699ddc9ef7df638813ad73562d7f628b33f06c91a426fc850d8b60cef51",
+      "sizeBytes": 74433250,
+      "launchExe": "Constructed.exe",
+      "exeSha256": "8c918e23b0eb644b2107a415d89e634406f63d6e56d3ac66c0bed6cee02a7040",
       "categories": [
         "3D",
         "Platformer"
@@ -812,6 +928,10 @@
       "description": "There are some small problems!",
       "version": "1.0.1",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/small-problems-v1.0.1/Small.Problems.zip",
+      "sha256": "6d388437f5f216eb8463871f7c8e6fc1d82cad4d73eb635465b70ab2e46bb0cc",
+      "sizeBytes": 103052894,
+      "launchExe": "Small Problems.exe",
+      "exeSha256": "05445092759fb8c3c065df35b44415742c729bd2d50351cd8250a852793f96e8",
       "categories": [
         "3D",
         "Game Jam",
@@ -840,6 +960,10 @@
       "description": "Hutao Platformer",
       "version": "1.0.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-v1.0.0/Slime.Impact.zip",
+      "sha256": "c9ca7cb24d386afd9561abbcdff334506148e4f3d3e0326c16852d724441f9e4",
+      "sizeBytes": 79280202,
+      "launchExe": "Slime Impact.exe",
+      "exeSha256": "7df10b8a3571d3f6c78c05b5e8574d5ee657f5be6c3758c2dc231503c0530b19",
       "categories": [
         "3D",
         "Platformer"
@@ -870,6 +994,10 @@
       "description": "Something lurks in the shadows!",
       "version": "0.1.0",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/the-forgotten-line-v0.1.0/The.Forgotten.Line.zip",
+      "sha256": "b9868265d20096f94828224bb3297186ceba65be1b5a55c13d3eb2664e017973",
+      "sizeBytes": 611438893,
+      "launchExe": "The Forgotten Line.exe",
+      "exeSha256": "9c47ec0a7ff285fdfd6fd8e03c34aee3c474eae813507482935f00787731849e",
       "categories": [
         "3D",
         "Tunnel",
@@ -904,6 +1032,10 @@
       "description": "Earn 1,000,000 in 30 days to save your late grandfather’s farm from your ambitious brother",
       "version": "0.4.2",
       "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.4.2/Everdew.zip",
+      "sha256": "80eb8c1f48eb5a234ebff86d62c9c453f8cd113b0c6fe4cacf87ba372a2a945f",
+      "sizeBytes": 49539203,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "2f59bd282a48ff03eb06ac7a675586553a25380a7406d94ea26d0b9696e15201",
       "categories": [
         "2D",
         "Game Jam"
