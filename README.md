@@ -74,6 +74,20 @@ The launcher reads its Store from these files on `main`:
 
 Games and apps share one entry shape: `id`, `name`, `description`, `version`, `zipUrl`, `categories`, `developers`, `imageUrl`, `heroUrl`, `images`, `videos` and `changelogUrl`. Games also use `engine`, `inputSupport` and `playerModes`.
 
+Write each entry's fields in this order, in the same groups store pages use (Steam, IGDB, schema.org `VideoGame`, winget), skipping any the entry doesn't have. The launcher doesn't care about order; it keeps entries easy to read and compare:
+
+| Group | Fields |
+| --- | --- |
+| Identity | `id`, `name`, `description` |
+| Made by | `developers`, then `engine` (games) or `license`, `homepageUrl` (apps) |
+| Genre and play | `categories`, `playerModes`, `inputSupport` |
+| Age rating | `ageRating`, `contentDescriptors` |
+| Media | `imageUrl`, `heroUrl`, `images`, `videos` |
+| Release | `version`, `changelogUrl` |
+| Download | `zipUrl`, `sha256`, `sizeBytes`, `launchExe`, `exeSha256` |
+
+Use two-space indentation with each list item on its own line, as `JSON.stringify(data, null, 2)` writes it.
+
 Optional fields for either kind:
 
 - `launchExe`: the exe to open, relative to the extracted folder (for example `bin/App.exe`). Defaults to `<name>.exe`. Breeze also uses it to find installs made before it started marking install folders.
@@ -81,6 +95,8 @@ Optional fields for either kind:
 - `sha256`: the SHA-256 of the zip. The launcher refuses an install whose download doesn't match.
 - `sizeBytes`: the download size in bytes.
 - `license` and `homepageUrl`: shown on app pages.
+- `ageRating`: the minimum age, one of `3`, `7`, `12`, `16` or `18` (the common PEGI/IARC age bands). Breeze shows it as a "12+" badge in the Store card tooltip and on Details; an entry without one shows "Not rated". These are Breeze's own ratings, so don't use official PEGI or ESRB logos for them.
+- `contentDescriptors`: what earned the rating, shown under it on Details. Any of `violence`, `bad-language`, `fear`, `sex`, `drugs`, `gambling`, `discrimination` and `in-game-purchases`; other values are ignored.
 
 Older launchers ignore fields they don't know, so these can be added at any time.
 

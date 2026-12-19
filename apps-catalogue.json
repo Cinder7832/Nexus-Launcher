@@ -5,21 +5,27 @@
       "id": "aseprite",
       "name": "Aseprite",
       "description": "Animated sprite editor and pixel art tool.",
-      "version": "1.3.18.6",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/aseprite-v1.3.18.6/Aseprite.zip",
-      "sha256": "383b510410771df119b216a5c16024b3ef4eecda145067466032d3ebf576fbe9",
-      "sizeBytes": 14835710,
-      "launchExe": "Aseprite.exe",
-      "exeSha256": "15763843627d4f9da86e5feaa2c2136dbb7b2e7298debb964507865598c69529",
-      "categories": ["Utility"],
-      "developers": ["Igara Studio S.A."],
+      "developers": [
+        "Igara Studio S.A."
+      ],
       "license": "Proprietary (EULA)",
       "homepageUrl": "https://aseprite.org/",
+      "categories": [
+        "Utility"
+      ],
+      "ageRating": null,
+      "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/apps/aseprite/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/apps/aseprite/hero.jpg",
       "images": [],
       "videos": [],
-      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/apps/aseprite.json"
+      "version": "1.3.18.6",
+      "changelogUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/changelogs/apps/aseprite.json",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/aseprite-v1.3.18.6/Aseprite.zip",
+      "sha256": "383b510410771df119b216a5c16024b3ef4eecda145067466032d3ebf576fbe9",
+      "sizeBytes": 14835710,
+      "launchExe": "Aseprite.exe",
+      "exeSha256": "15763843627d4f9da86e5feaa2c2136dbb7b2e7298debb964507865598c69529"
     }
   ]
 }
