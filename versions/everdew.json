@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "everdew",
+  "versions": [
+    {
+      "version": "0.4.2",
+      "date": "2026-03-05",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.4.2/Everdew.zip",
+      "sha256": "80eb8c1f48eb5a234ebff86d62c9c453f8cd113b0c6fe4cacf87ba372a2a945f",
+      "sizeBytes": 49539203,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "2f59bd282a48ff03eb06ac7a675586553a25380a7406d94ea26d0b9696e15201",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-02-16",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.4.1/Everdew.zip",
+      "sha256": "4e479e7fc246999ba8f48144c9ef8b1a1ca4fad9d9a8b6457c7506efb426db09",
+      "sizeBytes": 49658651,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "2f59bd282a48ff03eb06ac7a675586553a25380a7406d94ea26d0b9696e15201",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-02-04",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.4.0/Everdew.zip",
+      "sha256": "650fec1c0082fcee098bea2aa1102527f12e35e983a6887c7d779d830293e099",
+      "sizeBytes": 43972459,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.4",
+      "date": "2026-01-19",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.3.4/Everdew.zip",
+      "sha256": "3111d6aca4b83242b8838303424589db532f77b0a5f1faca0786f9141e302378",
+      "sizeBytes": 43954456,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.3",
+      "date": "2026-01-11",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.3.3/Everdew.zip",
+      "sha256": "7daa80d237065297def72e6ae46f90c36b202da146205db805c359fff23afb61",
+      "sizeBytes": 43946791,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.2",
+      "date": "2026-01-11",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.3.2/Everdew.zip",
+      "sha256": "58349a31e230cfbb1e3b65227535913afb3652bb4669b4727a75c91263af9319",
+      "sizeBytes": 43944238,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-01-11",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.3.1/Everdew.zip",
+      "sha256": "420ca3edd5566a94f4bc80d9c55d0d40fe4d65d4fb23120e7d64e57fd88f658f",
+      "sizeBytes": 43944223,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-01-11",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.3.0/Everdew.zip",
+      "sha256": "ea16d099bf8243144d23448a9e882c0c71cdf4a0fcb5e50f37b97b4cf3622e42",
+      "sizeBytes": 43944238,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.2.1",
+      "date": "2026-01-09",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.2.1/Everdew.zip",
+      "sha256": "d423341642503619b9c580fbaf61a5226b5fee71452680e25ed8bd82f2a687a3",
+      "sizeBytes": 43941897,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-01-09",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.2.0/Everdew.zip",
+      "sha256": "12c3f8e767497b68d116e3efed17d36075ec6614a4f477b64b823595ef7da627",
+      "sizeBytes": 43832182,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-01-03",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/everdew-v0.1.0/Everdew.zip",
+      "sha256": "9455f444e2eec349305f3c87ad2cd24d763c505ae3bbb51f32dc62fadfd49e1c",
+      "sizeBytes": 43049291,
+      "launchExe": "Everdew.exe",
+      "exeSha256": "3d4e1e8979594232012497bce924622fd5b92c29e13f8ddc420ae9b324990153",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}

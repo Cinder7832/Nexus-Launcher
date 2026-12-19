@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "blue-lock-clicker",
+  "versions": [
+    {
+      "version": "0.4.0",
+      "date": "2026-04-20",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-cliker-v0.4.0/Blue.Lock.Clicker.zip",
+      "sha256": "495e5fcb1098bbc418ca07b4b164c1bea3e3f51a09bad1582ceeacebc919d901",
+      "sizeBytes": 75318638,
+      "launchExe": "Blue Lock Clicker.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-04-15",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-clicker-v0.3.0/Blue.Lock.Clicker.zip",
+      "sha256": "6529e0bd35bd722f6c35ee70d51e649ca63cdff93083acd026dd0bbe9de2d9c6",
+      "sizeBytes": 55006683,
+      "launchExe": "Blue Lock Clicker.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-04-15",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-clicker-v0.2.0/Blue.Lock.Clicker.zip",
+      "sha256": "83d447db3e2a8231313a4157e2557af56f77099e2a9f8c7794f297354634e471",
+      "sizeBytes": 53499724,
+      "launchExe": "Blue Lock Clicker.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-04-13",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/blue-lock-clicker-v0.1.0/Blue.Lock.Clicker.zip",
+      "sha256": "6cc2d2f2e9452981326477ce4113b89f6e38db99563f52f5787420adcd372a38",
+      "sizeBytes": 49704542,
+      "launchExe": "Blue Lock Clicker.exe",
+      "exeSha256": "a39f66d4fcf4e6b4fe5c273e6487efc9ccdc336124dbb05f219b88673a4e5dcf",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}

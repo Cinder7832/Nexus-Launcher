@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "small-problems",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "date": "2026-01-10",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/small-problems-v1.0.1/Small.Problems.zip",
+      "sha256": "6d388437f5f216eb8463871f7c8e6fc1d82cad4d73eb635465b70ab2e46bb0cc",
+      "sizeBytes": 103052894,
+      "launchExe": "Small Problems.exe",
+      "exeSha256": "05445092759fb8c3c065df35b44415742c729bd2d50351cd8250a852793f96e8",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-01-03",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/smallproblems-v1.0.0/Small.Problems.zip",
+      "sha256": "9adcc3d68b055b790605176e11076556881f5677932c2ac98a97e38fc48d70ab",
+      "sizeBytes": 55996796,
+      "launchExe": "Small Problems.exe",
+      "exeSha256": "05445092759fb8c3c065df35b44415742c729bd2d50351cd8250a852793f96e8",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}

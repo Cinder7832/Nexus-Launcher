@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "momentum-bound-demo",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "date": "2026-02-06",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-demo-v0.2.0/Momentum.Bound.Demo.zip",
+      "sha256": "1b7f80bfdffc902301e3ee7f468e25f141065796322590bee534a91468fc9fd0",
+      "sizeBytes": 35538494,
+      "launchExe": "Momentum Bound Demo.exe",
+      "exeSha256": "b276dde183197d8e448c4a9e78689ae72f921888fd61d4e572ffcd550810422f",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-02-02",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/momentum-bound-demo-v0.1.0/Momentum.Bound.zip",
+      "sha256": "25a68dababa8357b5a4c9549ad199b4e44dd86d26125dfc4b25353f6f1c28b63",
+      "sizeBytes": 35524007,
+      "launchExe": "Momentum Bound.exe",
+      "exeSha256": "b276dde183197d8e448c4a9e78689ae72f921888fd61d4e572ffcd550810422f",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}

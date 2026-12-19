@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "slime-impact-2d",
+  "versions": [
+    {
+      "version": "3.0.0",
+      "date": "2026-02-08",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-2d-v3.0.0/Slime.Impact.2D.zip",
+      "sha256": "4daabf987153b75887b15af26f4665558a37d00267f42950570f4a924da845ea",
+      "sizeBytes": 95421116,
+      "launchExe": "Slime Impact 2D.exe",
+      "exeSha256": "45c95e821bfe5a6ac659c2c94132683d962a8c20effaddbaee00735380d633b3",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-02-03",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-2d-v2.0.0/Slime.Impact.2D.zip",
+      "sha256": "f692019f861838543a3a484fdbdbcc7ea77537420613bc61d1ae95523e2407b1",
+      "sizeBytes": 95866056,
+      "launchExe": "Slime Impact 2D.exe",
+      "exeSha256": "45c95e821bfe5a6ac659c2c94132683d962a8c20effaddbaee00735380d633b3",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-02-02",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/slime-impact-2d-v1.0.0/Slime.Impact.2D.zip",
+      "sha256": "10326ed8f6ff7ff06ba86e743381fd60374e2f1ef76f786dc2835b4451c05bfd",
+      "sizeBytes": 92931008,
+      "launchExe": "Slime Impact 2D.exe",
+      "exeSha256": "45c95e821bfe5a6ac659c2c94132683d962a8c20effaddbaee00735380d633b3",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}

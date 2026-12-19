@@ -12,6 +12,14 @@
       ]
     },
     {
+      "version": "3.0.1",
+      "date": "2026-06-27",
+      "title": "Maintenance release",
+      "body": [
+        "- Maintenance release following v3.0.0."
+      ]
+    },
+    {
       "version": "3.0.0",
       "date": "2026-06-27",
       "title": "Momentum Bound Lore DLC",

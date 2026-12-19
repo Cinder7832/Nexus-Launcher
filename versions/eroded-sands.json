@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "eroded-sands",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "date": "2026-04-20",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/eroded-sands-v1.0.1/Eroded.Sands.zip",
+      "sha256": "681c48b062fa8b83849832ef50d9e5d4b1492c20ad582de9cd31305afc517ded",
+      "sizeBytes": 603325278,
+      "launchExe": "Eroded Sands.exe",
+      "exeSha256": "5572a34c6b55a64b4cbdf3d3e9b2456c73a84515c878218721434936a9a564dc",
+      "status": "active",
+      "statusReason": ""
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-04-08",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/eroded-sands-v1.0.0/Eroded.Sands.zip",
+      "sha256": "f9407501a2712fb0e5c128567796df5809c3a0dce2ebbec5ba25287c75f9617a",
+      "sizeBytes": 608206274,
+      "launchExe": "Eroded Sands.exe",
+      "exeSha256": "6b776c1ffa5001603387c70adf7e0283cb74347e6ae7cd8b05e0824d2dcd890a",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}
